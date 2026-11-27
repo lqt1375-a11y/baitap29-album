@@ -1,0 +1,231 @@
+/* Custom CSS cho Website Album hinh anh Nang cao - Bai tap 29 */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Hero Header + Anh chan dung */
+.hero-section {
+    background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 55%, #1e3a8a 100%);
+    color: #ffffff;
+    padding: 56px 0;
+    margin-bottom: 40px;
+}
+
+.portrait-wrapper {
+    width: 155px;
+    height: 155px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid rgba(255, 255, 255, 0.9);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    margin: 0 auto;
+    background-color: #dbeafe;
+}
+
+.portrait-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.portrait-wrapper img:hover {
+    transform: scale(1.06);
+}
+
+.student-badge {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    padding: 5px 14px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    margin-top: 8px;
+}
+
+/* Album Grid Cards & Hover Overlay */
+.album-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #ffffff;
+    height: 100%;
+}
+
+.album-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(13, 110, 253, 0.18);
+}
+
+.img-overlay-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.img-overlay-container img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
+
+.album-card:hover .img-overlay-container img {
+    transform: scale(1.07);
+}
+
+/* Hieu ung Overlay khi hover - pointer-events: none de click xuyen xuong the img */
+.img-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(15, 23, 42, 0.62);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.img-overlay-container:hover .img-overlay {
+    opacity: 1;
+}
+
+.img-overlay h5 {
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.img-overlay p {
+    font-size: 0.88rem;
+    margin-bottom: 8px;
+    color: #e2e8f0;
+}
+
+.zoom-hint {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    background: rgba(37, 99, 235, 0.9);
+    color: #ffffff;
+    padding: 4px 12px;
+    border-radius: 50px;
+}
+
+.card-body {
+    padding: 16px 18px;
+}
+
+.card-title {
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 6px;
+    font-size: 1.05rem;
+}
+
+.card-text {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-bottom: 0;
+}
+
+/* Tuy chinh giao dien Bootstrap Modal (Background, vien, hieu ung) */
+.custom-modal .modal-content {
+    background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+    color: #f8fafc;
+    border: 2px solid #3b82f6;
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    overflow: hidden;
+    animation: modalZoomIn 0.25s ease-out;
+}
+
+@keyframes modalZoomIn {
+    from {
+        transform: scale(0.92);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.custom-modal .modal-header {
+    border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+    background-color: rgba(15, 23, 42, 0.85);
+    padding: 14px 20px;
+}
+
+.custom-modal .modal-title {
+    font-weight: 700;
+    color: #93c5fd;
+    font-size: 1.15rem;
+}
+
+.custom-modal .close {
+    color: #f8fafc;
+    text-shadow: none;
+    opacity: 0.85;
+    font-size: 1.8rem;
+    line-height: 1;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.custom-modal .close:hover {
+    color: #60a5fa;
+    opacity: 1;
+    transform: rotate(90deg);
+}
+
+.custom-modal .modal-body {
+    padding: 20px;
+    background-color: #0b1120;
+}
+
+#modalImage {
+    max-height: 70vh;
+    border-radius: 10px;
+    border: 3px solid rgba(255, 255, 255, 0.85);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+#modalCaption {
+    color: #cbd5e1;
+    font-size: 0.95rem;
+    margin-top: 14px;
+    margin-bottom: 0;
+}
+
+.custom-modal .modal-footer {
+    border-top: 1px solid rgba(148, 163, 184, 0.25);
+    background-color: rgba(15, 23, 42, 0.85);
+    padding: 12px 20px;
+}
+
+/* Footer */
+footer {
+    background-color: #1e293b;
+    color: #cbd5e1;
+    padding: 28px 0;
+    margin-top: 50px;
+}

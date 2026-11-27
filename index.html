@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Album hình ảnh sống mãi với thời gian - Nâng cao</title>
+    <!-- Bootstrap 4.4.1 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Thanh điều hướng (Navbar) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Lê Quốc Thắng | Album</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarAlbum"
+                    aria-controls="navbarAlbum" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarAlbum">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item active">
+                        <a class="nav-link" href="#home">Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#album">Bộ sưu tập</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tacgia">Tác giả</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header / Hero Section kèm ảnh chân dung cá nhân -->
+    <header id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center text-center text-md-left">
+                <div class="col-md-3 mb-4 mb-md-0">
+                    <div class="portrait-wrapper">
+                        <img src="images/chan-dung.jpg"
+                             class="img-fluid"
+                             alt="Ảnh chân dung Lê Quốc Thắng"
+                             data-toggle="modal"
+                             data-target="#imageModal"
+                             data-src="images/chan-dung.jpg"
+                             data-title="Ảnh chân dung tác giả - Lê Quốc Thắng"
+                             data-caption="Sinh viên Lê Quốc Thắng - MSSV: 231A010524 - Trường Đại học Văn Hiến (VHU).">
+                    </div>
+                </div>
+                <div class="col-md-9">
+                    <h1 class="display-5 font-weight-bold mb-2">Album hình ảnh sống mãi với thời gian</h1>
+                    <p class="lead mb-2">
+                        Nơi lưu giữ những khoảnh khắc thiên nhiên, cảnh sắc Việt Nam và kỷ niệm đáng nhớ theo năm tháng.
+                    </p>
+                    <div class="student-badge">
+                        Thực hiện: <strong>Lê Quốc Thắng</strong> &bull; MSSV: <strong>231A010524</strong> &bull; Đại học Văn Hiến (VHU)
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Phần hiển thị Album dạng lưới (Bootstrap Grid System) -->
+    <main id="album" class="container">
+        <div class="text-center mb-4">
+            <h2 class="font-weight-bold">Bộ Sưu Tập Kỷ Niệm</h2>
+            <p class="text-muted">Click vào từng bức ảnh bên dưới để xem ảnh kích thước lớn trong Modal</p>
+        </div>
+
+        <div class="row">
+            <!-- Ảnh 1 -->
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="card album-card">
+                    <div class="img-overlay-container">
+                        <img src="images/anh1.jpg"
+                             class="img-fluid"
+                             alt="Hoàng hôn biển Vũng Tàu"
+                             data-toggle="modal"
+                             data-target="#imageModal"
+                             data-src="images/anh1.jpg"
+                             data-title="1. Hoàng hôn biển Vũng Tàu"
+                             data-caption="Khoảnh khắc bầu trời rực cam đỏ tuyệt đẹp ven bờ biển Vũng Tàu.">
+                        <div class="img-overlay">
+                            <h5>Hoàng Hôn Biển Vũng Tàu</h5>
+                            <p>Khoảnh khắc bầu trời rực cam đỏ tuyệt đẹp ven bờ biển.</p>
+                            <span class="zoom-hint">Click để xem ảnh lớn</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">1. Hoàng hôn biển Vũng Tàu</h5>
+                        <p class="card-text">Chuyến đi biển đầy nắng gió cùng sắc cam rực rỡ cuối chiều.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ảnh 2 -->
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="card album-card">
+                    <div class="img-overlay-container">
+                        <img src="images/anh2.jpg"
+                             class="img-fluid"
+                             alt="Sài Gòn về đêm"
+                             data-toggle="modal"
+                             data-target="#imageModal"
+                             data-src="images/anh2.jpg"
+                             data-title="2. Sài Gòn về đêm"
+                             data-caption="Ánh đèn đô thị phản chiếu rực rỡ xuống dòng sông Sài Gòn.">
+                        <div class="img-overlay">
+                            <h5>Sài Gòn Về Đêm</h5>
+                            <p>Ánh đèn đô thị phản chiếu rực rỡ xuống dòng sông Sài Gòn.</p>
+                            <span class="zoom-hint">Click để xem ảnh lớn</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">2. Sài Gòn về đêm</h5>
+                        <p class="card-text">Nhịp sống sôi động và vẻ đẹp hiện đại của TP. Hồ Chí Minh.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ảnh 3 -->
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="card album-card">
+                    <div class="img-overlay-container">
+                        <img src="images/anh3.jpg"
+                             class="img-fluid"
+                             alt="Bình minh núi Bà Đen"
+                             data-toggle="modal"
+                             data-target="#imageModal"
+                             data-src="images/anh3.jpg"
+                             data-title="3. Bình minh núi Bà Đen"
+                             data-caption="Biển mây bồng bềnh cùng ánh bình minh trên đỉnh núi Bà Đen - Tây Ninh.">
+                        <div class="img-overlay">
+                            <h5>Bình Minh Núi Bà Đen</h5>
+                            <p>Biển mây bồng bềnh cùng ánh bình minh trên đỉnh núi.</p>
+                            <span class="zoom-hint">Click để xem ảnh lớn</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">3. Bình minh núi Bà Đen</h5>
+                        <p class="card-text">Vẻ đẹp hùng vĩ và yên bình của quê hương Tây Ninh buổi sáng sớm.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ảnh 4 -->
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="card album-card">
+                    <div class="img-overlay-container">
+                        <img src="images/anh4.jpg"
+                             class="img-fluid"
+                             alt="Rừng thông sáng sớm"
+                             data-toggle="modal"
+                             data-target="#imageModal"
+                             data-src="images/anh4.jpg"
+                             data-title="4. Rừng thông sáng sớm"
+                             data-caption="Rừng thông xanh mướt chìm trong màn sương mờ se lạnh ban mai.">
+                        <div class="img-overlay">
+                            <h5>Rừng Thông Sáng Sớm</h5>
+                            <p>Rừng thông xanh mướt chìm trong màn sương mờ ban mai.</p>
+                            <span class="zoom-hint">Click để xem ảnh lớn</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">4. Rừng thông sáng sớm</h5>
+                        <p class="card-text">Không khí trong lành và sắc xanh dịu mát của vùng cao nguyên.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ảnh 5 -->
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="card album-card">
+                    <div class="img-overlay-container">
+                        <img src="images/anh5.jpg"
+                             class="img-fluid"
+                             alt="Bến Nhà Rồng lịch sử"
+                             data-toggle="modal"
+                             data-target="#imageModal"
+                             data-src="images/anh5.jpg"
+                             data-title="5. Bến Nhà Rồng lịch sử"
+                             data-caption="Địa danh lịch sử lưu giữ dấu ấn thiêng liêng bên dòng sông Sài Gòn.">
+                        <div class="img-overlay">
+                            <h5>Bến Nhà Rồng Lịch Sử</h5>
+                            <p>Địa danh lịch sử lưu giữ dấu ấn thiêng liêng của dân tộc.</p>
+                            <span class="zoom-hint">Click để xem ảnh lớn</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">5. Bến Nhà Rồng lịch sử</h5>
+                        <p class="card-text">Kỷ niệm chuyến tham quan học tập thực tế tại Bảo tàng Hồ Chí Minh.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ảnh 6 -->
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="card album-card">
+                    <div class="img-overlay-container">
+                        <img src="images/anh6.jpg"
+                             class="img-fluid"
+                             alt="Cánh đồng hoa mùa thu"
+                             data-toggle="modal"
+                             data-target="#imageModal"
+                             data-src="images/anh6.jpg"
+                             data-title="6. Cánh đồng hoa mùa thu"
+                             data-caption="Sắc hoa rực rỡ khoe sắc dưới ánh nắng dịu dàng bên bờ hồ.">
+                        <div class="img-overlay">
+                            <h5>Cánh Đồng Hoa Mùa Thu</h5>
+                            <p>Sắc hoa rực rỡ khoe sắc dưới ánh nắng dịu dàng bên bờ hồ.</p>
+                            <span class="zoom-hint">Click để xem ảnh lớn</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">6. Cánh đồng hoa mùa thu</h5>
+                        <p class="card-text">Khung cảnh thiên nhiên tươi đẹp mang lại cảm giác thư thái.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer thông tin sinh viên -->
+    <footer id="tacgia" class="text-center">
+        <div class="container">
+            <p class="mb-1 font-weight-bold text-white">Bài tập 29 - Website Album hình ảnh Nâng cao (Bootstrap Modal)</p>
+            <p class="mb-0 small">Sinh viên thực hiện: Lê Quốc Thắng &ndash; MSSV: 231A010524 &ndash; SĐT: 0772 111 256</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Modal xem ảnh lớn -->
+    <div class="modal fade custom-modal" id="imageModal" tabindex="-1" role="dialog" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitle">Xem ảnh</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Đóng">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body text-center">
+                    <img id="modalImage" src="" class="img-fluid" alt="Ảnh lớn">
+                    <p id="modalCaption"></p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary btn-sm px-4" data-dismiss="modal">Đóng</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS, Popper.js, jQuery -->
+    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js"></script>
+
+    <!-- Script JS gán nguồn ảnh lớn vào Modal khi click -->
+    <script>
+        document.querySelectorAll('img[data-toggle="modal"]').forEach(img => {
+            img.addEventListener('click', function() {
+                const src = this.getAttribute('data-src');
+                const title = this.getAttribute('data-title') || 'Xem ảnh';
+                const caption = this.getAttribute('data-caption') || '';
+
+                document.getElementById('modalImage').setAttribute('src', src);
+                document.getElementById('modalTitle').textContent = title;
+                document.getElementById('modalCaption').textContent = caption;
+            });
+        });
+    </script>
+</body>
+</html>
